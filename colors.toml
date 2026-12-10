@@ -1,0 +1,70 @@
+# Herculon — 70s den after dark: walnut paneling, tobacco-stripe
+# upholstery, one lamp left on. Base24 dark palette by Moodring Studio.
+# Every value below mirrors a Base24 slot (noted inline); colors.toml is
+# canonical and Omarchy generates app configs from it.
+mode = "dark"
+
+accent = "#f69501"               # base0E lamp glow
+active_border_color = "#f69501"
+active_tab_background = "#614210"
+cursor = "#f9d3a0"               # base07 (Omarchy pins cursor to bright_foreground)
+selection = "#614210"            # base02
+selection_foreground = "#f9d3a0" # base07
+selection_background = "#614210" # base02
+muted = "#957039"                # base03
+
+bg = "#131007"
+background = "#131007"           # base00
+lighter_bg = "#1b0d00"
+lighter_background = "#1b0d00"   # base01
+dark_bg = "#0d0a04"
+dark_background = "#0d0a04"
+darker_bg = "#080602"
+darker_background = "#080602"
+
+fg = "#e7bd87"
+foreground = "#e7bd87"           # base05
+dark_fg = "#bb9561"
+dark_foreground = "#bb9561"      # base04
+light_fg = "#fddaa5"
+light_foreground = "#fddaa5"     # base06
+bright_fg = "#f9d3a0"
+bright_foreground = "#f9d3a0"    # base07
+
+red = "#8b512f"                  # base08
+orange = "#b2853d"               # base09
+yellow = "#e2b52b"               # base0A
+green = "#8b721d"                # base0B
+cyan = "#c59524"                 # base0C
+blue = "#d17c00"                 # base0D
+magenta = "#f69501"              # base0E
+brown = "#805c41"                # base0F
+
+bright_red = "#96582f"           # base12
+bright_yellow = "#c3a354"        # base13
+bright_green = "#c39c43"         # base14
+bright_cyan = "#c39f41"          # base15
+bright_blue = "#d8841c"          # base16
+bright_magenta = "#805926"       # base17
+
+hyprland_active_border = "rgba(f69501ee) rgba(c59524ee) 45deg"
+hyprland_inactive_border = "rgba(614210aa)"
+
+# ANSI mirror for consumers that read color0-color15. Keep in step with the
+# semantic keys above.
+color0 = "#131007"
+color1 = "#8b512f"
+color2 = "#8b721d"
+color3 = "#e2b52b"
+color4 = "#d17c00"
+color5 = "#f69501"
+color6 = "#c59524"
+color7 = "#e7bd87"
+color8 = "#957039"
+color9 = "#96582f"
+color10 = "#c39c43"
+color11 = "#c3a354"
+color12 = "#d8841c"
+color13 = "#805926"
+color14 = "#c39f41"
+color15 = "#f9d3a0"

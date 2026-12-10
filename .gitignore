@@ -1,0 +1,7 @@
+.work/
+frameshot.toml
+.frameshot-capture.*/
+.DS_Store
+*.bak
+*.swp
+*~

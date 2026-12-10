@@ -1,0 +1,157 @@
+/** Herculon — GTK 3/4 and Aether projection */
+@define-color background #131007;
+@define-color surface #1b0d00;
+@define-color raised_surface #614210;
+@define-color selection #614210;
+@define-color foreground #e7bd87;
+@define-color muted_text #bb9561;
+@define-color focus #f69501;
+@define-color flame #e2b52b;
+@define-color black #131007;
+@define-color red #8b512f;
+@define-color green #8b721d;
+@define-color yellow #e2b52b;
+@define-color blue #d17c00;
+@define-color magenta #f69501;
+@define-color cyan #c59524;
+@define-color white #e7bd87;
+@define-color bright_black #957039;
+@define-color bright_red #96582f;
+@define-color bright_green #c39c43;
+@define-color bright_yellow #c3a354;
+@define-color bright_blue #d8841c;
+@define-color bright_magenta #805926;
+@define-color bright_cyan #c39f41;
+@define-color bright_white #f9d3a0;
+
+@define-color accent_bg_color @focus;
+@define-color accent_fg_color @background;
+@define-color accent_color @flame;
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color sidebar_backdrop_color @surface;
+@define-color sidebar_shade_color @black;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_backdrop_color @background;
+@define-color headerbar_shade_color @black;
+@define-color card_bg_color @raised_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+@define-color destructive_bg_color @bright_red;
+@define-color destructive_fg_color @bright_white;
+@define-color success_bg_color @bright_green;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_red;
+@define-color error_fg_color @bright_white;
+@define-color borders alpha(@flame, 0.16);
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @black;
+@define-color theme_selected_bg_color @raised_surface;
+@define-color theme_selected_fg_color @bright_white;
+@define-color insensitive_bg_color @background;
+@define-color insensitive_fg_color @muted_text;
+@define-color insensitive_base_color @black;
+@define-color theme_unfocused_fg_color @foreground;
+@define-color theme_unfocused_text_color @foreground;
+@define-color theme_unfocused_bg_color @background;
+@define-color theme_unfocused_base_color @black;
+@define-color theme_unfocused_selected_bg_color @raised_surface;
+@define-color theme_unfocused_selected_fg_color @foreground;
+@define-color unfocused_insensitive_color @muted_text;
+@define-color unfocused_borders alpha(@foreground, 0.10);
+@define-color warning_color @yellow;
+@define-color error_color @bright_red;
+@define-color success_color @bright_green;
+@define-color destructive_color @bright_red;
+@define-color content_view_bg @black;
+@define-color text_view_bg @black;
+
+window, dialog, messagedialog, alertdialog.background {
+  background-color: @window_bg_color;
+  color: @window_fg_color;
+}
+headerbar {
+  background-color: @headerbar_bg_color;
+  color: @headerbar_fg_color;
+  border-bottom: 1px solid alpha(@flame, 0.14);
+}
+button {
+  border-radius: 7px;
+  border: 1px solid alpha(@foreground, 0.12);
+  background-color: alpha(@raised_surface, 0.74);
+  color: @foreground;
+}
+button:hover {
+  border-color: alpha(@flame, 0.52);
+  background-color: alpha(@focus, 0.18);
+}
+button:active, button:checked, button.suggested-action {
+  border-color: alpha(@flame, 0.78);
+  background-color: @focus;
+  color: @background;
+}
+button.destructive-action {
+  background-color: @bright_red;
+  color: @bright_white;
+}
+entry, spinbutton, dropdown, combobox {
+  border-radius: 7px;
+  border: 1px solid alpha(@foreground, 0.14);
+  background-color: alpha(@black, 0.72);
+  color: @foreground;
+}
+entry:focus, spinbutton:focus, dropdown:focus, combobox:focus {
+  border-color: @flame;
+  box-shadow: 0 0 0 1px alpha(@focus, 0.45);
+}
+row:selected, list row:selected, navigation-sidebar row:selected {
+  background-color: @raised_surface;
+  color: @bright_white;
+  border-left: 2px solid @flame;
+}
+row:hover, list row:hover, navigation-sidebar row:hover {
+  background-color: alpha(@focus, 0.10);
+}
+popover > contents, menu, .menu {
+  border-radius: 9px;
+  border: 1px solid alpha(@flame, 0.18);
+  background-color: @popover_bg_color;
+  color: @popover_fg_color;
+}
+switch:checked, check:checked, radio:checked {
+  background-color: @focus;
+  color: @background;
+}
+selection, text selection {
+  background-color: @raised_surface;
+  color: @bright_white;
+}
+scrollbar slider {
+  min-width: 6px;
+  min-height: 28px;
+  border-radius: 6px;
+  background-color: alpha(@muted_text, 0.42);
+}
+scrollbar slider:hover { background-color: alpha(@flame, 0.72); }
+messagedialog label { color: @dialog_fg_color; }
+messagedialog .title, alertdialog .title { font-weight: 700; }
+messagedialog button { padding: 8px 14px; }
+filechooser .dialog-action-box { border-top: 1px solid alpha(@flame, 0.18); }
+filechooser #pathbarbox { border-bottom: 1px solid alpha(@flame, 0.18); }
+toast { background-color: @raised_surface; color: @foreground; border-radius: 9px; }
+banner revealer widget { background: @raised_surface; color: @foreground; padding: 6px; }
+card, .card { border-radius: 9px; }
+tooltip { border-radius: 7px; }

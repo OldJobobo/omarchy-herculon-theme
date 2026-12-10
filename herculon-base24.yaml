@@ -1,0 +1,36 @@
+system: "base24"
+name: "Herculon"
+slug: "herculon"
+author: "Moodring Studio"
+variant: "dark"
+
+palette:
+  # --- dark walnut & lamp cream neutral ramp ---
+  base00: "#131007" # Dark Walnut Paneling - default background
+  base01: "#1B0D00" # Espresso Wainscot    - lighter background
+  base02: "#614210" # Tobacco Cushion      - selection background
+  base03: "#957039" # Aged Brass Seam      - comments / muted
+  base04: "#BB9561" # Woven Linen Shade    - dark foreground
+  base05: "#E7BD87" # Warm Lamp Cream      - default foreground
+  base06: "#FDDAA5" # Tungsten Shade Glow  - light foreground
+  base07: "#F9D3A0" # Soft Bulb Ivory      - brightest foreground
+
+  # --- tobacco-stripe & lamp-glow accents ---
+  base08: "#8B512F" # Burnt Umber Stripe   - red / error
+  base09: "#B2853D" # Ochre Olefin Yarn    - orange / constants
+  base0A: "#E2B52B" # Harvest Gold Thread  - yellow / classes / warning
+  base0B: "#8B721D" # Olive Tobacco Weave  - green / strings / success
+  base0C: "#C59524" # Brass Finial Gold    - cyan / support
+  base0D: "#D17C00" # Deep Amber Ashtray   - blue / functions / info
+  base0E: "#F69501" # Tungsten Lamp Glow   - magenta / keywords / accent
+  base0F: "#805C41" # Walnut Armrest       - brown / deprecated
+
+  # --- base24 extension ---
+  base10: "#0D0A04" # Deep Den Shadow      - darker background
+  base11: "#080602" # Midnight Carpet      - darkest background
+  base12: "#96582F" # Warm Rust Stripe     - bright red
+  base13: "#C3A354" # Straw Weave          - bright yellow
+  base14: "#C39C43" # Sunlit Mustard       - bright green
+  base15: "#C39F41" # Antique Brass        - bright cyan
+  base16: "#D8841C" # Glowing Filament     - bright blue
+  base17: "#805926" # Smoked Umber         - bright magenta
